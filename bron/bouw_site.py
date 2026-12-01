@@ -60,7 +60,7 @@ VOET = """<footer class="voet">
 </html>
 """
 
-BIJGEWERKT = "19 november 2026"
+BIJGEWERKT = "1 december 2026"
 
 
 def pagina(bestand, titel, omschrijving, inhoud):
