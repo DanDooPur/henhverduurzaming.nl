@@ -326,4 +326,3 @@ details .antwoord { padding: 4px 18px 14px; }
 .onze-kijk > :last-child { margin-bottom: 0; }
 .onze-kijk .advies { margin: 12px 0 0; padding-top: 10px; border-top: 1px dashed var(--lijn); }
 .onze-kijk .advies:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-.onze-kijk .rochdale { margin: 12px 0 0; padding-top: 10px; border-top: 1px dashed var(--lijn); }
